@@ -1,0 +1,21 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Attach to RN Debugger",
+      "type": "node",
+      "request": "attach",
+      "port": 8081,
+      "cwd": "${workspaceRoot}",
+      "skipFiles": ["<node_internals>/**"]
+    },
+    {
+      "name": "Debug Android",
+      "type": "node",
+      "request": "launch",
+      //"program": "${workspaceRoot}/node_modules/.bin/react-native",
+      "args": ["run-android"],
+      "console": "integratedTerminal"
+    }
+  ]
+}
